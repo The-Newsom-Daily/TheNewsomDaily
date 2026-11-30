@@ -1,5 +1,37 @@
 [
   {
+    "id": "f0db2a8f5511",
+    "title": "NPR: Newsom Spent $40 Billion to End Homeless Crisis, But It Got Worse",
+    "source": "Yahoo",
+    "source_url": "https://www.yahoo.com",
+    "source_domain": "www.yahoo.com",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcWg1NXJhb21zYkZUY1I2X0YxcWxnR0U4WXd0Sk82ZnVldVV0aXNGOXlaTEw1QmJRM3pyQktWaXNXYmVOT0doeUl5cy1BNkZOZnNUOWlIenh4QU0yclB5NjJHWHFvYlNPaTdCb0lSWDV2SzVHcFNjS1J4U1F5LWNTNEpLc0JPc2Vm?oc=5",
+    "published": "2026-11-30T03:50:00+00:00",
+    "published_display": "Nov 30, 2026",
+    "query": "Gavin Newsom",
+    "image": "",
+    "real_url": "",
+    "bias": "C",
+    "topic": "Domestic",
+    "region": "US"
+  },
+  {
+    "id": "5fc3b91ed2c2",
+    "title": "Nearly 470 people file for 2028 US presidential race",
+    "source": "The Siasat Daily",
+    "source_url": "https://www.siasat.com",
+    "source_domain": "www.siasat.com",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNTI2Uk1aOVVTTmp2OGZOVzBrZEJDakRwMC1PNzJyNXJkUVNIeWhMRnVBd3BoeGxCbUZEWWFRdlpFQlZyd2ZGSkhKTGdtT0VFWkRiUnlkQ1ZzT0FFZWxoclY3YUVMQ08yOXppcU9QbXl0a2RBeXNsTXVKU1g1ckR3M2F5UWRlQ1JkSmlmU9IBkgFBVV95cUxQZ0h2S2VIMHIyVWtlaDVkX3cxX1RaWFQwcWNGWXNpUGZjcE02NDdGT2FDcUhBRVNrdTllWGY5LVU4a3BSclRodUJLajRJRlNKeWtkYnBVUEM0OTJaTWY3eHdYNzRmOFpmb0NUV1p3YTRwaFdFaEZTbWFNeUs1Nzc5cGhNYUc0UGZzdDU4V3ZoY0FsZw?oc=5",
+    "published": "2026-11-30T02:37:02+00:00",
+    "published_display": "Nov 30, 2026",
+    "query": "Newsom president 2028",
+    "image": "",
+    "real_url": "",
+    "bias": "?",
+    "topic": "2028 Race",
+    "region": "US"
+  },
+  {
     "id": "5d7562a3409d",
     "title": "Newsom&#x27;s plan to commute California death sentences sparks PR and legal war. What to know",
     "source": "Sacramento Bee",
@@ -32,6 +64,22 @@
     "region": "Americas"
   },
   {
+    "id": "521eaf009515",
+    "title": "Cali keeps pouring billions into a \u2018super-fast\u2019 train project that\u2019s going nowhere",
+    "source": "New York Post",
+    "source_url": "https://nypost.com",
+    "source_domain": "nypost.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZU1ZUzVkVThZVzZuSDQ1dWdESERJTGNnRnZlem9FMVJUd0Z1ZUYtZmNfYVZxNThCbkc2eEZpMTg3TkFDeWhBaUU4TzVJUHpwd3FkTEhIcXp5emh0a0dhZHpYVThqcVJXYTdsanlpVENPWG1XZjRKaUs2VUVJbmpsZkFUZ3BoUy11VDBidFNPWHFna2VtaGc4cG9XN0ZPN0kta3JrMm93TlJfWDhhajVNTWNzNWNRQUpCTmhn?oc=5",
+    "published": "2026-11-29T22:32:00+00:00",
+    "published_display": "Nov 29, 2026",
+    "query": "Gavin Newsom",
+    "image": "",
+    "real_url": "",
+    "bias": "LR",
+    "topic": "Domestic",
+    "region": "US"
+  },
+  {
     "id": "711a2851ab4f",
     "title": "Debbie Dingell reveals Gavin Newsom was only 2028 hopeful who didn\u2019t call her during midterms: \u2018I won\u2019t forget it\u2019",
     "source": "Washington Examiner",
@@ -60,6 +108,22 @@
     "image": "https://media.breitbart.com/media/2026/11/GettyImages2305572109-640x335.jpg",
     "real_url": "https://www.breitbart.com/politics/2026/11/29/unlikely-npr-reports-that-gavin-newsoms-promise-to-stop-homeless-crisis-a-dismal-failure/",
     "bias": "R",
+    "topic": "General",
+    "region": "US"
+  },
+  {
+    "id": "318de6623fcf",
+    "title": "California employers face near-100% hike for injury program paying out for asthma, erectile dysfunction",
+    "source": "New York Post",
+    "source_url": "https://nypost.com",
+    "source_domain": "nypost.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYmpQNUs4aDFtdUxjYkZfODgyUmstc0s2TGtLb09ueEV2M2VYYnRVR3J5Ymg5LWdDRmU5LXJtMkNvblNUWnd2Ulp6N3pLNm1iZ1kzbC10ejJGMk1UYlpSam9VN1NGTWZjNDNoeVFxRUZvb1VPd0JBMlBfQUFVaWZCWTlBMnVWQ0JrYVMyYTJON1lQdERKbko3aDV2eVhkMFFKRFFJM1cycjZiMVk?oc=5",
+    "published": "2026-11-29T19:35:00+00:00",
+    "published_display": "Nov 29, 2026",
+    "query": "Newsom California",
+    "image": "",
+    "real_url": "",
+    "bias": "LR",
     "topic": "General",
     "region": "US"
   },
@@ -960,6 +1024,22 @@
     "region": "US"
   },
   {
+    "id": "22db0b04c020",
+    "title": "California\u2019s nanny state is coming for teenagers with an absurd new car rule",
+    "source": "New York Post",
+    "source_url": "https://nypost.com",
+    "source_domain": "nypost.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVUdJUnBhcXZlRUtjWVl0eTlwYzJDcHF6RmZfeDNvd0ZGTGNCNVlybEl1Q2FURVFJNlVlZ3poNDhIOHZNb3lmVmR2Q2Zxb0RfYmo2N3dtQlJqbmg3cTlMWFFuY1pxR3pOVHNBZm04b1YzTHNpTVZZQWlSTndEZ1ZqTkN0UW1RenFTaVZ2bE9pdGQyaURuUmdOTURUQlpGa2kzbVRFM0JxclptOWdXbmViVXNOSmo?oc=5",
+    "published": "2026-11-26T23:02:00+00:00",
+    "published_display": "Nov 26, 2026",
+    "query": "Newsom California",
+    "image": "",
+    "real_url": "",
+    "bias": "LR",
+    "topic": "General",
+    "region": "US"
+  },
+  {
     "id": "ec7ddda52b48",
     "title": "States with Highest Unemployment Rates Kept Democrats in Power",
     "source": "Breitbart",
@@ -1053,6 +1133,22 @@
     "real_url": "",
     "bias": "?",
     "topic": "Tech & AI",
+    "region": "US"
+  },
+  {
+    "id": "5317f0a1bb7e",
+    "title": "Gavin Newsom believes in executing only the innocent",
+    "source": "Washington Times",
+    "source_url": "https://www.washingtontimes.com",
+    "source_domain": "www.washingtontimes.com",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOHhsaWIyU0FUNVd5YkxxZEdDMUV5anVQRXQ1WFFhMTlnRWJWV2VDNlNVMmJnMWN1UUZHT0JFWjl4LU81dUtIdVJDdXE2YlhpZmVvck5SZFBOQXB1SC1wNkJQOGxFWUlWRDNmNVhHeVVvZ3pLenNDRDFLTkY2b1p5SEJTV3JOeWYwUDNBdzVnRkQ1UmtDUk5Fb09ycFVoNlF4Vmc?oc=5",
+    "published": "2026-11-26T17:21:56+00:00",
+    "published_display": "Nov 26, 2026",
+    "query": "Gavin Newsom",
+    "image": "",
+    "real_url": "",
+    "bias": "LR",
+    "topic": "General",
     "region": "US"
   },
   {
